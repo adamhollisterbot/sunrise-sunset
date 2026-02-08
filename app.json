@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "sunriseSunset",
-    "slug": "sunriseSunset",
+    "name": "sunrise-sunset",
+    "slug": "sunrise-sunset",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
